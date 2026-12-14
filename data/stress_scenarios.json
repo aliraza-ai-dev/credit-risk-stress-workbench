@@ -1,0 +1,17 @@
+[
+  {
+    "scenario_name": "Base Case",
+    "pd_multiplier": 1.0,
+    "lgd_add_on": 0.0
+  },
+  {
+    "scenario_name": "Mild Downturn",
+    "pd_multiplier": 1.35,
+    "lgd_add_on": 0.05
+  },
+  {
+    "scenario_name": "Severe Shock",
+    "pd_multiplier": 1.85,
+    "lgd_add_on": 0.12
+  }
+]
